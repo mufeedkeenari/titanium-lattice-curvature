@@ -53,3 +53,9 @@ To explore another section, change `--section` to any index from 0 to 30. Try se
 Yi Guo, David M. Collins, Edmund Tarleton, Felix Hofmann, Angus J. Wilkinson and T. Ben Britton (2020), *Dislocation density distribution at slip band-grain boundary intersections*. Acta Materialia **182**, 172–183. [Article](https://doi.org/10.1016/j.actamat.2019.10.031)
 
 Yi Guo and Ben Britton (2019), *Micro-Laue diffraction data used in the publication “Dislocation density distribution at slip band-grain boundary intersections”*, Zenodo, version 2. The orientations and published density maps are available under Creative Commons Attribution 1.0 Generic. The figure in this repository was newly calculated and plotted from those data. Retain the dataset attribution when reusing it. [Dataset](https://doi.org/10.5281/zenodo.3521826) · [License](https://creativecommons.org/licenses/by/1.0/)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+Guo and Britton's deposited rotation fields and published dislocation-density maps retain their CC BY 1.0 Generic license.
